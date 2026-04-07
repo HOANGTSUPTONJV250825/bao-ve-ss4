@@ -14,7 +14,7 @@ import java.time.LocalDateTime;
 @Setter
 @Getter
 
-public class PurchageResponseDTO {
+public class PurchaseResponseDTO {
     private Long id;
     private String username;
     private LocalDateTime purchageDate;
